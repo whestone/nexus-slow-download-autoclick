@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Nexus Slow Download Autoclick",
+  "version": "1.2",
+  "description": "Klickt auf Nexus-Dateiseiten automatisch auf Slow download und schliesst den Tab danach.",
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.nexusmods.com/*"],
+      "all_frames": true,
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
